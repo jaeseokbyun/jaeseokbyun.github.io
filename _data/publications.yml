@@ -10,6 +10,12 @@
 #     - { name: arXiv, url: https://arxiv.org/abs/0000.00000 }
 #     - { name: Code,  url: https://github.com/... }
 
+- title: "PoTA: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases"
+  authors: "Jaeseok Byun, Joonyoung Chang, and Taesup Moon"
+  venue: Preprint
+  year: 2026
+  preprint: true
+
 - title: Region-Aware Text-to-Image Retrieval with Efficient Region-Informed Sequential Query Embedding
   authors: "Seokhyeon Jeong*, Jaeseok Byun*, Paul Hongsuck Seo, and Taesup Moon"
   venue: Preprint
