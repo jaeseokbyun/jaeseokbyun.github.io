@@ -10,7 +10,7 @@
 #     - { name: arXiv, url: https://arxiv.org/abs/0000.00000 }
 #     - { name: Code,  url: https://github.com/... }
 
-- title: "PoTA: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases"
+- title: "PoTAS: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases"
   authors: "Jaeseok Byun, Joonyoung Chang, and Taesup Moon"
   venue: Preprint
   year: 2026
