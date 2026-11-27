@@ -60,9 +60,9 @@ awards:
 
 services:
   - kind: Conferences
-    items: ICML 2023–2025, NeurIPS 2023–2025, ICLR 2024–2026, CVPR 2024–2026, ICCV 2025, ECCV 2026, AAAI 2024–2026, EMNLP 2023
+    items: ICML 2023–2025, NeurIPS 2023–2025, 2027, ICLR 2024–2027, CVPR 2024–2026, ICCV 2025, ECCV 2026, AAAI 2024–2027, EMNLP 2023
   - kind: Journals
-    items: TMLR 2024–2026
+    items: TPAMI 2027, TMLR 2024–2026
 
 activities:
   - period: "2016.09 – 2017.12"
