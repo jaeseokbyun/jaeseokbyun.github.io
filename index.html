@@ -23,7 +23,11 @@ layout: default
   </div>
 </header>
 
-<p class="bio">{{ p.bio }}</p>
+<div class="bio">
+  {%- for para in p.bio %}
+  <p>{{ para }}</p>
+  {%- endfor %}
+</div>
 
 <div class="anchor" id="publications">
 

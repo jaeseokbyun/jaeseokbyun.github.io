@@ -194,6 +194,9 @@ a:hover {
   max-width: 66ch;
 }
 
+.bio p { margin: 0 0 .85em; }
+.bio p:last-child { margin-bottom: 0; }
+
 /* ── sections ──────────────────────────────────────────── */
 .section { margin-top: 3.4rem; }
 

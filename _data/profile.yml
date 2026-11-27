@@ -30,17 +30,22 @@ links:
   # - name: CV
   #   url: /assets/files/cv.pdf
 
-bio: >-
-  I am a research scientist working towards developing practical AI
-  algorithms in resource-constrained systems. I received my Ph.D. in Electrical
-  and Computer Engineering from <a href="https://www.snu.ac.kr">Seoul National University</a>,
-  advised by Taesup Moon, with the Outstanding Dissertation Award. In
-  Fall 2026, I will join the Agentic AI team at
-  <a href="https://aws.amazon.com">Amazon Web Services (AWS)</a> in New York as an
-  (Incoming) Applied Scientist. During my Ph.D., I worked as a
-  research intern at <a href="https://amazon.jobs/content/en/teams/agi">Amazon AGI</a>
-  and <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research Asia</a>,
-  and as a visiting student researcher at
-  <a href="https://web.stanford.edu/~tsachy/group.html">Stanford University</a>.
-  My primary research focus lies in image denoising, multi-modal
-  representation learning, and agentic AI.
+# 문단마다 "- >-" 블록 하나. 위에서부터 순서대로 출력됩니다.
+bio:
+  - >-
+    I am a research scientist developing practical AI algorithms for
+    resource-constrained systems. My research focuses on image denoising,
+    multi-modal representation learning, and agentic AI.
+  - >-
+    I received my Ph.D. in Electrical and Computer Engineering from
+    <a href="https://www.snu.ac.kr">Seoul National University</a> under the
+    supervision of Taesup Moon, where my thesis won the Distinguished
+    Dissertation Award. During my Ph.D., I was a research intern at
+    <a href="https://amazon.jobs/content/en/teams/agi">Amazon AGI</a> and
+    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research Asia</a>,
+    and a visiting student researcher at
+    <a href="https://web.stanford.edu/~tsachy/group.html">Stanford University</a>.
+  - >-
+    In Fall 2026, I will join the Agentic AI team at
+    <a href="https://aws.amazon.com">Amazon Web Services (AWS)</a> in New York
+    as an Applied Scientist.
