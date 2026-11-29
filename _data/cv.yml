@@ -62,7 +62,7 @@ services:
   - kind: Conferences
     items: ICML, NeurIPS, EMNLP (since 2023); ICLR, CVPR, AAAI (since 2024); ICCV (since 2025); ECCV (since 2026)
   - kind: Journals
-    items: TMLR (since 2024); TPAMI (since 2027)
+    items: TMLR (since 2024); TPAMI (since 2026)
 
 activities:
   - period: "2016.09 – 2017.12"
